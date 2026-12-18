@@ -1,0 +1,10 @@
+started,run,status,model,augment,lr,epochs,seed,best_epoch,val_loss,val_acc,val_macro_f1,seconds,device,note
+2026-12-18T13:08:23,scratch_seed0,ok,small_cnn,basic,0.001,40,0,40,1.1168,0.6274,0.6326,153,Tesla T4,
+2026-12-18T13:10:56,scratch_seed1,ok,small_cnn,basic,0.001,40,1,30,1.0144,0.6561,0.6359,150,Tesla T4,
+2026-12-18T13:13:25,scratch_seed2,ok,small_cnn,basic,0.001,40,2,24,0.9166,0.6242,0.6164,150,Tesla T4,
+2026-12-18T13:15:55,finetune_seed0,ok,resnet18,basic,0.0001,15,0,15,0.6999,0.7739,0.76,60,Tesla T4,
+2026-12-18T13:16:55,finetune_seed1,ok,resnet18,basic,0.0001,15,1,10,0.8801,0.7484,0.7431,59,Tesla T4,
+2026-12-18T13:17:55,finetune_seed2,ok,resnet18,basic,0.0001,15,2,13,0.7946,0.7357,0.7321,60,Tesla T4,
+2026-12-18T13:18:55,frozen_seed0,ok,resnet18_frozen,basic,0.001,15,0,11,0.7502,0.7452,0.7267,59,Tesla T4,
+2026-12-18T13:19:53,noaug_seed0,ok,resnet18,none,0.0001,15,0,7,0.8179,0.6879,0.6788,55,Tesla T4,
+2026-12-18T13:20:48,strongcolor_seed0,ok,resnet18,strong_color,0.0001,15,0,11,1.4588,0.5924,0.5502,81,Tesla T4,
