@@ -1,24 +1,24 @@
 run,file,true,pred,confidence,cause
-finetune_seed0,mandarin/mandarin_016.jpg,mandarin,grapefruit,1.00,
-finetune_seed0,grapefruit/grapefruit_007.jpg,grapefruit,kiwi,1.00,
-finetune_seed0,mandarin/mandarin_021.jpg,mandarin,grapefruit,1.00,
-finetune_seed0,lemon/lemon_020.jpg,lemon,kiwi,0.98,
-finetune_seed0,grapefruit/grapefruit_008.jpg,grapefruit,kiwi,0.98,
-finetune_seed0,orange/orange_026.jpg,orange,grapefruit,0.98,
-finetune_seed0,mandarin/mandarin_011.jpg,mandarin,lemon,0.98,
-finetune_seed0,grapefruit/grapefruit_004.jpg,grapefruit,kiwi,0.98,
-finetune_seed0,lemon/lemon_023.jpg,lemon,apple,0.98,
-finetune_seed0,orange/orange_025.jpg,orange,grapefruit,0.97,
-finetune_seed0,lemon/lemon_024.jpg,lemon,apple,0.97,
-finetune_seed0,orange/orange_019.jpg,orange,grapefruit,0.97,
-finetune_seed0,mandarin/mandarin_025.jpg,mandarin,grapefruit,0.96,
-finetune_seed0,grapefruit/grapefruit_014.jpg,grapefruit,kiwi,0.95,
-finetune_seed0,mandarin/mandarin_018.jpg,mandarin,grapefruit,0.95,
-finetune_seed0,lemon/lemon_019.jpg,lemon,kiwi,0.94,
-finetune_seed0,grapefruit/grapefruit_006.jpg,grapefruit,kiwi,0.94,
-finetune_seed0,grapefruit/grapefruit_013.jpg,grapefruit,kiwi,0.94,
-finetune_seed0,mandarin/mandarin_013.jpg,mandarin,apple,0.93,
-finetune_seed0,grapefruit/grapefruit_009.jpg,grapefruit,kiwi,0.92,
+finetune_seed0,mandarin/mandarin_016.jpg,mandarin,grapefruit,1.00,close-up or in hand
+finetune_seed0,grapefruit/grapefruit_007.jpg,grapefruit,kiwi,1.00,close-up or in hand
+finetune_seed0,mandarin/mandarin_021.jpg,mandarin,grapefruit,1.00,light
+finetune_seed0,lemon/lemon_020.jpg,lemon,kiwi,0.98,look-alike
+finetune_seed0,grapefruit/grapefruit_008.jpg,grapefruit,kiwi,0.98,close-up or in hand
+finetune_seed0,orange/orange_026.jpg,orange,grapefruit,0.98,close-up or in hand
+finetune_seed0,mandarin/mandarin_011.jpg,mandarin,lemon,0.98,light
+finetune_seed0,grapefruit/grapefruit_004.jpg,grapefruit,kiwi,0.98,light
+finetune_seed0,lemon/lemon_023.jpg,lemon,apple,0.98,look-alike
+finetune_seed0,orange/orange_025.jpg,orange,grapefruit,0.97,look-alike
+finetune_seed0,lemon/lemon_024.jpg,lemon,apple,0.97,close-up or in hand
+finetune_seed0,orange/orange_019.jpg,orange,grapefruit,0.97,close-up or in hand
+finetune_seed0,mandarin/mandarin_025.jpg,mandarin,grapefruit,0.96,look-alike
+finetune_seed0,grapefruit/grapefruit_014.jpg,grapefruit,kiwi,0.95,close-up or in hand
+finetune_seed0,mandarin/mandarin_018.jpg,mandarin,grapefruit,0.95,close-up or in hand
+finetune_seed0,lemon/lemon_019.jpg,lemon,kiwi,0.94,close-up or in hand
+finetune_seed0,grapefruit/grapefruit_006.jpg,grapefruit,kiwi,0.94,close-up or in hand
+finetune_seed0,grapefruit/grapefruit_013.jpg,grapefruit,kiwi,0.94,close-up or in hand
+finetune_seed0,mandarin/mandarin_013.jpg,mandarin,apple,0.93,light
+finetune_seed0,grapefruit/grapefruit_009.jpg,grapefruit,kiwi,0.92,close-up or in hand
 finetune_seed0,orange/orange_012.jpg,orange,grapefruit,0.92,
 finetune_seed0,mandarin/mandarin_017.jpg,mandarin,grapefruit,0.91,
 finetune_seed0,grapefruit/grapefruit_012.jpg,grapefruit,kiwi,0.91,
